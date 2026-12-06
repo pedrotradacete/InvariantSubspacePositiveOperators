@@ -1,0 +1,10 @@
+/.lake/
+
+# Local manuscript, TeX build products, and manuscript-to-Lean notes
+positive-invariant-subspace.*
+/FORMALIZATION.md
+
+# Local phase guides and reference paper
+/AGENTS_Phase1.md
+/AGENTS_Phase2.md
+/isp-hilbert-spaces.pdf
