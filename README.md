@@ -4,9 +4,9 @@ This Lean 4 project formalizes the construction of a positive contraction $T$ on
 
 ## Manuscript and reading seminar
 
-We used GPT-6.2 Astra to develop the construction and its Lean formalization. We plan to post the manuscript, *A positive operator on $L^2[0,1]$ without nontrivial closed invariant subspaces*, on Hexagon. We will add the citation and link here when it is available.
+We used GPT-6.2 Astra to develop the construction and its Lean formalization. The manuscript, *A positive operator on $L^2[0,1]$ without nontrivial closed invariant subspaces*, is available in Hexagon: (https://hexagonmath.org/2612.00658v1).
 
-We are organizing an online reading seminar to work through the proof together and present its steps. Anyone interested in attending or presenting is welcome. To get in touch, [open a GitHub issue](https://github.com/pedrotradacete/InvariantSubspacePositiveOperators/issues/new).
+We are organizing an online reading seminar to work through the proof together and present its steps. Anyone interested in attending or presenting is welcome.
 
 ## Reading the proof
 
